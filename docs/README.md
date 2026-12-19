@@ -48,8 +48,8 @@ PRs welcome to address any of these caveats!
 1. **Clone the Repository**
 
    ```shell
-   git clone https://github.com/Avunu/web_kiosk.git
-   cd web_kiosk
+   git clone https://github.com/Avunu/nixos-web-kiosk.git
+   cd nixos-web-kiosk
    ```
 
 2. **Configure Environment Variables**
