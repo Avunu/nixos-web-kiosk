@@ -7,9 +7,9 @@ tags: [kiosk, usb, firefox]
 updated: 2026-11-24
 ---
 
-This document shows how to build the `web_kiosk` image, a small NixOS live system that boots straight into Firefox in kiosk mode on a URL you choose, with your WiFi credentials baked in. Use it when you need a dedicated single-page display (a dashboard, a sign-in screen, a status board) that starts itself when you plug in a USB drive and power on.
+This document shows how to build the `nixos-web-kiosk` image, a small NixOS live system that boots straight into Firefox in kiosk mode on a URL you choose, with your WiFi credentials baked in. Use it when you need a dedicated single-page display (a dashboard, a sign-in screen, a status board) that starts itself when you plug in a USB drive and power on.
 
-The project lives at [github.com/Avunu/web_kiosk](https://github.com/Avunu/web_kiosk) and is MIT licensed.
+The project lives at [github.com/Avunu/nixos-web-kiosk](https://github.com/Avunu/nixos-web-kiosk) and is MIT licensed.
 
 ## What you get
 
@@ -40,8 +40,8 @@ The flake builds the image for the system it runs on, and the kiosk only support
 Clone the repository and move into it:
 
 ```bash
-git clone https://github.com/Avunu/web_kiosk.git
-cd web_kiosk
+git clone https://github.com/Avunu/nixos-web-kiosk.git
+cd nixos-web-kiosk
 ```
 
 The build reads four environment variables. The simplest way to set them is a `.env` file in the project root.
@@ -249,7 +249,7 @@ These are the project's own stated caveats:
 - The image is static and non-upgradable. Updates mean rebuilding and reflashing.
 - The ISO is about 1.6 GB, larger than the job strictly needs.
 
-Pull requests that address these are welcome on the [project repository](https://github.com/Avunu/web_kiosk).
+Pull requests that address these are welcome on the [project repository](https://github.com/Avunu/nixos-web-kiosk).
 
 ## Related documents
 
